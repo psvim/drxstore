@@ -102,7 +102,7 @@ Fix: `requireAdmin()` now checks both `$_SESSION['admin_id']` and `$_SESSION['ad
 
 The updater accepted an arbitrary ZIP file uploaded by the user and extracted its contents into the application root. There was no extension allow-list, no PHP-file restriction, and no package signature verification. An attacker with access to the updater page could upload a ZIP containing a PHP file, complete the update, and execute arbitrary code by requesting that file over HTTP.
 
-Fix: The updater no longer accepts user-uploaded files. It now fetches releases exclusively from `https://api.github.com/repos/psvineet/drxstore/releases/latest`, verifies the download URL is under `github.com` or `objects.githubusercontent.com`, and downloads the archive server-side. During extraction, any file with an executable extension (`.php`, `.phtml`, `.phar`, `.htaccess`, `.php5`, `.php7`, etc.) is skipped. Files targeting `data/` or `config/` are also skipped. The updater displays the release version, release notes, and a diff of what will change before the user confirms.
+Fix: The updater no longer accepts user-uploaded files. It now fetches releases exclusively from `https://api.github.com/repos/psvim/drxstore/releases/latest`, verifies the download URL is under `github.com` or `objects.githubusercontent.com`, and downloads the archive server-side. During extraction, any file with an executable extension (`.php`, `.phtml`, `.phar`, `.htaccess`, `.php5`, `.php7`, etc.) is skipped. Files targeting `data/` or `config/` are also skipped. The updater displays the release version, release notes, and a diff of what will change before the user confirms.
 
 ---
 

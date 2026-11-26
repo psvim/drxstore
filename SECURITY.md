@@ -13,7 +13,7 @@
 
 **Please do not open a public GitHub issue for security vulnerabilities.**
 
-If you discover a security vulnerability in DRXStore, please report it privately via a [GitHub Security Advisory](https://github.com/psvineet/drxstore/security/advisories/new) or by emailing **ci.vps@proton.me**.
+If you discover a security vulnerability in DRXStore, please report it privately via a [GitHub Security Advisory](https://github.com/psvim/drxstore/security/advisories/new) or by emailing **ci.vps@proton.me**.
 
 ### Please include:
 * A clear description of the issue
@@ -54,7 +54,7 @@ We follow a **90-day coordinated disclosure window** from the date of first cont
 | **C1** | **Critical** | **Broken Authorization:** `requireAdmin()` checked session existence but not the user role, granting staff users access to all admin pages. Combined with `users.php` accepting the `role` field from POST without restriction, a staff user could escalate to admin. |
 | **C2** | **Critical** | **Remote Code Execution (RCE):** The software updater accepted an arbitrary uploaded ZIP archive with no file-type restrictions or signature verification. An uploaded PHP file could be requested directly over HTTP and executed. |
 
-* **Tracking:** [GHSA-7xhx-j29g-xgx4](https://github.com/psvineet/drxstore/security/advisories/GHSA-7xhx-j29g-xgx4)
+* **Tracking:** [GHSA-7xhx-j29g-xgx4](https://github.com/psvim/drxstore/security/advisories/GHSA-7xhx-j29g-xgx4)
 * **CVE Status:** Pending
 * **CVSS v3.1 Score:** **8.8** (`CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H`)
 * **CWE References:** `CWE-863` (Incorrect Authorization), `CWE-434` (Unrestricted Upload of File with Dangerous Type)
@@ -70,7 +70,7 @@ We follow a **90-day coordinated disclosure window** from the date of first cont
 * **Injection Defense:** All database queries are parameterised; HTML outputs are escaped using `e()` (`htmlspecialchars`).
 * **Data Encryption:** Sensitive configurations (such as SMTP passwords) are encrypted using **AES-256-GCM** at rest.
 * **Authentication Security:** Rate limiting and IP lockout active across all login forms and the supplier contact interface. `session_regenerate_id(true)` executed upon authentication; 2-hour idle timeout enforced.
-* **Secure Updater:** Updates are restricted to official releases fetched strictly from `github.com/psvineet/drxstore` via the GitHub API. Direct user-uploaded archives are rejected, and executable file types are blocked during extraction.
+* **Secure Updater:** Updates are restricted to official releases fetched strictly from `github.com/psvim/drxstore` via the GitHub API. Direct user-uploaded archives are rejected, and executable file types are blocked during extraction.
 * **Hardened Security Headers:** Admin responses enforce strict HTTP headers (`CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`).
 * **Path & Directory Protection:** Web server rules (`nginx.conf.example`, `.htaccess`) and PHP-level entry guards block direct HTTP access to internal directories (`/data`, `/config`, `/helpers`, `/views`).
 * **Password Policy:** Minimum 8-character passwords with mandatory numeric or special character requirements enforced.

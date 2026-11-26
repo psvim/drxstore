@@ -114,7 +114,7 @@ Key protections built into DRXStore:
 - **AES-256-GCM** encryption for stored SMTP credentials at rest
 - IP-based rate limiting and account lockouts across login and contact forms
 - Session ID regeneration on authentication with a 2-hour idle timeout
-- Secure updater fetching updates strictly from `github.com/psvineet/drxstore` via GitHub API
+- Secure updater fetching updates strictly from `github.com/psvim/drxstore` via GitHub API
 - Hardened HTTP security headers (`CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`)
 - Strict password complexity enforcement across all forms
 
@@ -124,7 +124,7 @@ Key protections built into DRXStore:
 
 If you have questions, need assistance with installation, or want to suggest new features, please join our community:
 
-- **Help & Questions:** Open a topic in [GitHub Discussions](https://github.com/psvineet/drxstore/discussions)
+- **Help & Questions:** Open a topic in [GitHub Discussions](https://github.com/psvim/drxstore/discussions)
 - **Direct Email Contact:** [ci.vps@proton.me](mailto:ci.vps@proton.me)
 - **Security Disclosures:** Please review our [Security Policy](SECURITY.md) to submit private reports.
 
