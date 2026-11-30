@@ -4,7 +4,7 @@
 
 | Version | Supported | Notes |
 | :--- | :--- | :--- |
-| **3.0.x** & **3.1.x**| Yes | Current active release |
+| **3.0.x**, **3.1.x** & **3.2.x**| Yes | Current active release |
 | **2.0.x** | No | End of Life; upgrade immediately |
 
 ---
@@ -31,6 +31,20 @@ We follow a **90-day coordinated disclosure window** from the date of first cont
 ---
 
 ## Disclosure History
+
+### 3.2.0 — November 2026
+* **Reported by:** Peter Wilfahrt ([GitHub](https://github.com/p-w) | [Web](https://pw.is))
+* **Overview:** Peter identified a broken access control issue in the supplier purchase-order handler (`public/supplier/orders.php`). The `save_prices` POST branch was gated only on a status value that silently defaulted to `pending` when the supplied `po_id` did not belong to the requesting supplier, and the subsequent price/status writes were keyed only on `po_id` with no ownership check. This allowed an authenticated supplier to set arbitrary line-item prices and totals, and flip the status, on any purchase order in the system — including ones belonging to other suppliers. He reported the issue privately via GitHub Private Vulnerability Reporting with a proof of concept and a ready-to-apply patch.
+
+| ID | Severity | Issue Summary |
+| :--- | :--- | :--- |
+| **M1** | **Medium** | **Broken Access Control (IDOR):** `public/supplier/orders.php` allowed the `save_prices` branch to execute for any `po_id`, regardless of supplier ownership, because the null case from the ownership-filtered lookup was never checked before entering the branch (`CWE-639`). |
+
+* **Tracking:** [GHSA-v987-pm7m-r8mf](https://github.com/psvim/drxstore/security/advisories/GHSA-v987-pm7m-r8mf)
+* **CVSS v3.1 Score:** **6.5** (`CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N`)
+* **CWE References:** `CWE-639` (Authorization Bypass Through User-Controlled Key)
+
+---
 
 ### 3.1.0 — November 2026
 * **Reported by:** Peter Wilfahrt ([GitHub](https://github.com/p-w) | [Web](https://pw.is))

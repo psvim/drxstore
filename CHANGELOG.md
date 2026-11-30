@@ -4,6 +4,18 @@ All notable changes to DRXStore are documented here.
 
 ---
 
+## [3.2.0] — 2026-11-30
+
+### Security Fixes
+
+- **Broken access control: supplier could tamper with another supplier's purchase order (Medium, CVSS 6.5 — `CWE-639`):** `public/supplier/orders.php` looked up the submitted `po_id` with an ownership filter (`supplier_id === $supId`), but the `save_prices` branch was gated only on the resulting status string, which silently defaulted to `'pending'` when no matching (i.e. not-owned) PO was found. Because the branch itself never checked that the PO object was non-null, and the subsequent `po_items`/`purchase_orders` writes were keyed only on the raw `po_id` from the request, an authenticated supplier could submit arbitrary line-item prices and a status change (`price_updated`) against any purchase order in the system, including ones belonging to other suppliers. Fixed by requiring the ownership-checked `$po` to be non-null before entering the branch, mirroring the existing guard on the sibling "shipped" status-update branch directly below it.
+
+### Acknowledgements
+
+Security issue in 3.2.0 was reported by **Peter Wilfahrt** ([GitHub](https://github.com/p-w) | [Web](https://pw.is)) via GitHub Security Advisory [GHSA-v987-pm7m-r8mf](https://github.com/advisories/GHSA-v987-pm7m-r8mf). Thank you.
+
+---
+
 ## [3.1.0] — 2026-11-14
 
 ### Security Fixes

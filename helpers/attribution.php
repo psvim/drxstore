@@ -1,6 +1,6 @@
 <?php
 /**
- * DRXStore v3.1.0 - Attribution Protection System
+ * DRXStore v3.2.0 - Attribution Protection System
  * Developed by Vineet | ci.vps@proton.me
  *
  * Multi-layer mechanism:

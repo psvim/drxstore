@@ -1,6 +1,6 @@
 <?php
 /**
- * DRXStore v1.0 - Front Controller
+ * DRXStore v3.2.0 - Front Controller
  * Works from root OR any subdirectory (drxstore, webroot, etc.)
  * Developed by Vineet
  */
