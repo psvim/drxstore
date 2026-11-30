@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $current = $po['status'] ?? 'pending';
 
     // Handle save prices — sets status to price_updated (admin must confirm)
-    if (($_POST['save_action'] ?? '') === 'save_prices' && in_array($current, ['pending','price_updated'])) {
+    if ($po && ($_POST['save_action'] ?? '') === 'save_prices' && in_array($current, ['pending','price_updated'])) {
         $prices = $_POST['item_price'] ?? [];
         if (is_array($prices)) {
             foreach ($prices as $item_id => $price) {
