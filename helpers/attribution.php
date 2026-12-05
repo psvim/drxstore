@@ -1,7 +1,7 @@
 <?php
 /**
  * DRXStore v3.2.0 - Attribution Protection System
- * Developed by Vineet | ci.vps@proton.me
+ * Developed by Vineet | vops@tuta.io
  *
  * Multi-layer mechanism:
  * Layer 1: Runtime integrity hash stored in data/
@@ -14,14 +14,14 @@
  */
 
 define('_AUTHOR_RAW',  'Vineet');
-define('_AUTHOR_EMAIL','ci.vps@proton.me');
+define('_AUTHOR_EMAIL','vops@tuta.io');
 // _BUILD_SIG always reflects the installed APP_VERSION — auto-updated on every upgrade
 define('_BUILD_SIG',   'DRXStore-v' . (defined('APP_VERSION') ? APP_VERSION : '0.0.0') . '-by-Vineet');
 
 // Canonical strings — version field uses APP_VERSION so it tracks upgrades automatically
 define('_ATTR_CANONICAL', serialize([
     'author'  => 'Vineet',
-    'email'   => 'ci.vps@proton.me',
+    'email'   => 'vops@tuta.io',
     'product' => 'DRXStore',
     'version' => (defined('APP_VERSION') ? APP_VERSION : '0.0.0'),
 ]));

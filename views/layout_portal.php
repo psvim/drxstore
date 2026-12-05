@@ -1,7 +1,7 @@
 <?php
 /**
  * DRXStore v4 - Portal Layout (Supplier + Customer)
- * Developed by Vineet | ci.vps@proton.me
+ * Developed by Vineet | vops@tuta.io
  */
 function _portalNavIcon(string $name): string {
     $icons = [

@@ -13,7 +13,7 @@
 
 **Please do not open a public GitHub issue for security vulnerabilities.**
 
-If you discover a security vulnerability in DRXStore, please report it privately via a [GitHub Security Advisory](https://github.com/psvim/drxstore/security/advisories/new) or by emailing **ci.vps@proton.me**.
+If you discover a security vulnerability in DRXStore, please report it privately via a [GitHub Security Advisory](https://github.com/psvim/drxstore/security/advisories/new) or by emailing **vops@tuta.io**.
 
 ### Please include:
 * A clear description of the issue

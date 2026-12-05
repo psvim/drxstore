@@ -1,6 +1,6 @@
 # DRXStore v3.2.0 — Complete Pharmacy Management System
 
-**Developed by Vineet | ci.vps@proton.me**
+**Developed by Vineet | vops@tuta.io**
 
 > Version 3.2.0 patches a broken access control issue in the supplier purchase-order handler (`public/supplier/orders.php`) that allowed an authenticated supplier to tamper with another supplier's PO prices and status. Version 3.1.0 added strip/packing-based stock and sales entry with auto unit calculation, fixed all v3.0.1 display bugs, replaced emoji with SVG icons throughout, and patched an authentication gap in the batch lookup endpoint (`get_batches.php`). Upgrading is strongly recommended.
 
@@ -125,7 +125,7 @@ Key protections built into DRXStore:
 If you have questions, need assistance with installation, or want to suggest new features, please join our community:
 
 - **Help & Questions:** Open a topic in [GitHub Discussions](https://github.com/psvim/drxstore/discussions)
-- **Direct Email Contact:** [ci.vps@proton.me](mailto:ci.vps@proton.me)
+- **Direct Email Contact:** [vops@tuta.io](mailto:vops@tuta.io)
 - **Security Disclosures:** Please review our [Security Policy](SECURITY.md) to submit private reports.
 
 ---

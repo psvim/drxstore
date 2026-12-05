@@ -7,7 +7,7 @@
 if (!defined('APP_NAME'))    define('APP_NAME',    'DRXStore');
 if (!defined('APP_VERSION')) define('APP_VERSION', '3.2.0');
 if (!defined('APP_AUTHOR'))  define('APP_AUTHOR',  'Vineet');
-if (!defined('ADMIN_EMAIL')) define('ADMIN_EMAIL', 'ci.vps@proton.me');
+if (!defined('ADMIN_EMAIL')) define('ADMIN_EMAIL', 'vops@tuta.io');
 
 if (!defined('ROOT'))     define('ROOT',     dirname(__DIR__));
 if (!defined('DATA_DIR')) define('DATA_DIR', ROOT . '/data');

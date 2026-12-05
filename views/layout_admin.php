@@ -1,7 +1,7 @@
 <?php
 /**
  * DRXStore v4 - Admin Layout
- * Developed by Vineet | ci.vps@proton.me
+ * Developed by Vineet | vops@tuta.io
  */
 
 // SVG icon library - all inline, no emoji, no font icons

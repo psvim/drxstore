@@ -1,7 +1,7 @@
 <?php
 if (!defined('ROOT')) define('ROOT', dirname(dirname(dirname(__FILE__))));
 /**
- * DRXStore - Customers | Developed by Vineet | ci.vps@proton.me
+ * DRXStore - Customers | Developed by Vineet | vops@tuta.io
  */
 require_once ROOT.'/config/app.php'; require_once ROOT.'/views/layout_admin.php'; requireStaff();
 $errors=[];

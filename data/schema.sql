@@ -1,6 +1,6 @@
 -- ============================================================
 -- DRXStore v3.2.0 — Full MySQL Schema
--- Developed by Vineet | ci.vps@proton.me
+-- Developed by Vineet | vops@tuta.io
 -- Auto-generated from MySQLDB::tableSchema()
 -- Run this to create all tables on a fresh database.
 -- ============================================================
